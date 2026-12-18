@@ -2,7 +2,7 @@
 
 **A lightweight, fast, and stylish web browser built with Rust & Tauri, featuring live animated wallpapers and deep customization.**
 
-![Wezer Browser Preview](preview.png)
+![Wezer Browser Preview]([preview.png](https://github.com/w3z3r/wezerbrowser/blob/main/preview.jpg))
 
 ## ✨ Key Features
 
