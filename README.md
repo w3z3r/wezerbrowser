@@ -1,24 +1,30 @@
 # 🚀 Wezer Browser
 
-**Speed, style, and total control over your screen.** ✨
+**A lightweight, fast, and stylish web browser built with Rust & Tauri, featuring live animated wallpapers and deep customization.**
 
-Built for those tired of bloated, sluggish browsers, **Wezer Browser** feels faster and lighter than Chrome from the very first click. It keeps your tabs smooth and responsive without draining your system resources.
+![Wezer Browser Preview](preview.png)
+
+## ✨ Key Features
+
+* ⚡ **Ultra-Lightweight & Fast:** Powered by Rust and Tauri, using significantly less RAM and CPU than traditional Chromium-based browsers.
+* 🎨 **Live Animated Wallpapers:** Bring your new tab page to life with smooth, dynamic backgrounds that match your aesthetic.
+* 🕒 **Dynamic Top Island:** Built-in clock and quick status indicator seamlessly integrated into the tab bar.
+* 🛠 **Deep Customization:** Sleek dark UI, customizable quick-access shortcuts, and a distraction-free browsing experience.
+
+## 🛠 Tech Stack
+
+* **Backend / Core:** Rust
+* **Framework:** Tauri (WebView2)
+* **OS:** Windows 11 (64-bit)
+
+## 📥 Download & Installation
+
+1. Go to the **[Releases](https://github.com)** section on the right.
+2. Download the latest `.exe` installer from the **Assets** list.
+3. Run the installer and enjoy a cleaner, faster web!
+
+* **Security Scan:** Verified clean on [VirusTotal](https://www.virustotal.com/gui/file/1850bb7c6f6588e7ef5cf41ee8fed5ec6e6513b926d09a19569c6e169bf02a44).
 
 ---
+*Crafted by [w3z3r](https://github.com)*
 
-### 🔥 Why Choose Wezer Browser?
-
-* ⚡ **Fast & Lightweight:** Instant page loads and optimized memory usage, even with dozens of tabs open.
-* 🎨 **Live Animated Wallpapers:** Bring your new tab page to life with smooth, dynamic backgrounds that match your vibe.
-* 🛠️ **Deep Customization:** Tailor themes, colors, layouts, and quick-access panels to fit your exact workflow.
-* 🧹 **Clean Daily Experience:** Zero visual clutter, effortless navigation, and pure comfort.
-
----
-
-### 📥 Download
-
-Download the latest version for Windows from the [Releases](../../releases/latest) page! 👇
-
-1. Go to the **Releases** section on the right (or click the link above).
-2. Download the `.exe` file from the **Assets** list.
-3. Run it and enjoy a faster web! 🎉
